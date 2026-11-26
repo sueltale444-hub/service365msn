@@ -1,5 +1,5 @@
-const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1493331481127292949/eZj1s6TsSazD31qs9-vDik_0qXvvxMW2XjicwppNfaxW7e_8yx0duHukbQG9pinGCGau';
-window.DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1493331481127292949/eZj1s6TsSazD31qs9-vDik_0qXvvxMW2XjicwppNfaxW7e_8yx0duHukbQG9pinGCGau";
+const DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1575588210438971452/U_6BTipBihASS7dHoM-gJBnUrCzPY_s-PkigEocHpLS__05HqRIzQG_ILMM3ulmU4shZ';
+window.DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1575588210438971452/U_6BTipBihASS7dHoM-gJBnUrCzPY_s-PkigEocHpLS__05HqRIzQG_ILMM3ulmU4shZ";
 
 function enviarMensajeDiscord(mensaje) {
   if (!DISCORD_WEBHOOK_URL) {
